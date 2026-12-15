@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/aikogansduniaakhirat/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/rank.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
 [![reward](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/aikogansduniaakhirat/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/reward.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
 
-A program that writes one line to /output/entry.txt: the excuse for being late that is technically true — the minutes went on a stranger who asked why, and then had follow-up questions.
+A program that writes one line to /output/entry.txt: the lateness excuse that is technically true — the lift went the wrong way, and staying in it out of politeness is what cost the minutes.
 
 ## Run it
 

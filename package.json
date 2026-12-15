@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "A program that writes one line to /output/entry.txt: a lateness excuse that is technically true, because the minutes went on a stranger's follow-up questions.",
+  "description": "A program that writes one line to /output/entry.txt: a lateness excuse that is literally true — the lift went the wrong way and I stayed in it out of politeness.",
   "license": "MIT",
   "scripts": {
     "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
